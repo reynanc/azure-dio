@@ -1,11 +1,13 @@
-# 📸 Pasta de Evidências do Laboratório
+# 📸 Evidências do Laboratório
 
-Salve aqui as capturas de tela obtidas durante a execução prática no **Portal do Azure** usando os nomes abaixo:
+Capturas de tela registradas no **Portal do Microsoft Azure** durante o estudo prático de Máquinas Virtuais:
 
-1. `01-criacao-vm.png` — Tela de criação da VM (aba Básico ou Validação aprovada).
-2. `02-visao-geral-vm.png` — Página de Visão Geral da VM mostrando o status **Em execução** e o **IP Público**.
-3. `03-instalacao-iis.png` — Execução do comando `Install-WindowsFeature -name Web-Server -IncludeManagementTools` no PowerShell dentro da VM.
-4. `04-validacao-navegador.png` — Página do **IIS** aberta no navegador pelo IP público da VM.
-5. `05-limpeza-recursos.png` — Exclusão do Grupo de Recursos (`rg-dio-az900-vm`) concluída.
+## 1. Portal do Azure — Dashboard e Início Rápido
+Painel principal do Microsoft Azure exibindo a área de recursos e os atalhos de **Máquinas Virtuais do Windows** e **Linux**.
 
-> Depois de adicionar as imagens nesta pasta, abra o arquivo [`../README.md`](../README.md) e remova os marcadores de comentário (`<!--` e `-->`) na seção **Evidências do Laboratório** para exibir os prints diretamente na página do GitHub.
+![Portal do Azure - Meu Dashboard](./01-portal-azure-dashboard.png)
+
+## 2. Criar um Recurso — Seleção de Máquina Virtual
+Tela de criação de recursos no Portal do Azure destacando **Máquina virtual** entre os Serviços Populares do Azure.
+
+![Portal do Azure - Criar um recurso (Máquina virtual)](./02-criar-recurso-vm.png)

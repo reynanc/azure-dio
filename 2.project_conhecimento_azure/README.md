@@ -191,34 +191,17 @@ As **Azure Virtual Machines** são um serviço de **IaaS (Infraestrutura como Se
 
 ## 📸 Evidências do Laboratório (`images/`)
 
-A pasta [`images/`](./images/) está organizada para armazenar as capturas de tela de cada etapa executada no Portal do Azure.
+Abaixo estão as capturas de tela registradas no **Portal do Microsoft Azure** (armazenadas na pasta [`images/`](./images/)):
 
-| # | Etapa Documentada | Arquivo Esperado |
-| :-: | :--- | :--- |
-| 01 | Criação da VM (aba Básico / Validação aprovada) | `images/01-criacao-vm.png` |
-| 02 | Visão geral da VM em execução e IP Público | `images/02-visao-geral-vm.png` |
-| 03 | Instalação do IIS via PowerShell no Windows Server | `images/03-instalacao-iis.png` |
-| 04 | Página web do IIS acessível pelo IP público no navegador | `images/04-validacao-navegador.png` |
-| 05 | Exclusão do Grupo de Recursos (Clean Up) | `images/05-limpeza-recursos.png` |
+### 1. Portal do Azure — Dashboard e Início Rápido
+Painel inicial do Portal do Azure com acesso aos recursos e aos atalhos de provisionamento de **Máquinas Virtuais do Windows**.
 
-<!--
-Após salvar suas capturas de tela na pasta images/, basta remover este bloco de comentário para exibi-las automaticamente no GitHub:
+![Portal do Azure - Meu Dashboard](./images/01-portal-azure-dashboard.png)
 
-### 1. Criação da VM no Portal do Azure
-![Criação da VM](./images/01-criacao-vm.png)
+### 2. Criar um Recurso — Seleção de Máquina Virtual
+Tela **Criar um recurso** no Portal do Azure exibindo o serviço **Máquina virtual** entre os Serviços Populares do Azure.
 
-### 2. Visão Geral da VM e IP Público
-![Visão Geral da VM](./images/02-visao-geral-vm.png)
-
-### 3. Instalação do IIS via PowerShell
-![Instalação do IIS](./images/03-instalacao-iis.png)
-
-### 4. Validação no Navegador
-![Validação no Navegador](./images/04-validacao-navegador.png)
-
-### 5. Limpeza de Recursos
-![Limpeza de Recursos](./images/05-limpeza-recursos.png)
--->
+![Portal do Azure - Criar um recurso (Máquina virtual)](./images/02-criar-recurso-vm.png)
 
 ---
 
@@ -236,7 +219,7 @@ Após salvar suas capturas de tela na pasta images/, basta remover este bloco de
 - [x] Estudar os fundamentos de Azure Virtual Machines e IaaS
 - [x] Documentar a arquitetura, criação, acesso RDP, instalação do IIS e limpeza de recursos
 - [x] Estruturar o repositório com documentação técnica em Markdown e pasta `images/`
-- [ ] Adicionar as capturas de tela do Portal do Azure na pasta [`images/`](./images/)
+- [x] Adicionar as capturas de tela do Portal do Azure na pasta [`images/`](./images/)
 - [ ] Subir o projeto para o GitHub e entregar o link na plataforma da DIO 🚀
 
 ---
